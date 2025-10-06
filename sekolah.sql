@@ -1,7 +1,5 @@
--- 1. Membuat database
 CREATE DATABASE sekolah;
 
--- 2. Membuat tabel siswa dan nilai
 CREATE TABLE siswa (
     id SERIAL PRIMARY KEY,
     nama VARCHAR(100) NOT NULL,
