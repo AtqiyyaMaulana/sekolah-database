@@ -14,7 +14,6 @@ CREATE TABLE nilai (
     nilai INT
 );
 
--- 3. Mengisi data siswa dan nilai
 INSERT INTO siswa (nama, umur, jurusan)
 VALUES
 ('Andi', 16, 'IPA'),
@@ -36,7 +35,6 @@ VALUES
 (5, 'Sosiologi', 75),
 (5, 'Ekonomi', 78);
 
--- 4. Query (SELECT)
 SELECT * FROM siswa;
 
 SELECT nama FROM siswa WHERE jurusan = 'IPA';
@@ -47,7 +45,6 @@ JOIN nilai ON siswa.id = nilai.siswa_id
 GROUP BY siswa.nama
 ORDER BY rata_nilai DESC;
 
--- 5. Update & Delete
 UPDATE siswa
 SET jurusan = 'IPA'
 WHERE nama = 'Budi';
